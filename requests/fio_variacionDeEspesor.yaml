@@ -54,7 +54,7 @@ materials:
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 0.8
     
-     - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 20.0
 
