@@ -25,44 +25,44 @@ description: "comparing different materials with differents thickness.momentum i
 beam:
   particle: "e-"            # Options: e-, e+, pi+, pi-, proton, mu+, mu-
   momenta_GeV: [3.0]  # List of momenta to simulate (GeV/c)
-  num_events: 10000         # Events per configuration (1000 for quick, 50000 for publication)
+  num_events: 2000         # Events per configuration (1000 for quick, 50000 for publication)
 
 # ─── Target Materials ───
 # Pick from the materials list below, or use any Geant4 NIST material name
 materials:
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 5.0
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 8.0
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 2.0
     
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 14.0
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 0.5
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 0.8
     
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 20.0
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 25.0
 
-   - name: "Nylon"
+  - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 23.0
 # ─── What to produce ───
