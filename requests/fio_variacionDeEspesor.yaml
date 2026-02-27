@@ -30,27 +30,27 @@ beam:
 # ─── Target Materials ───
 # Pick from the materials list below, or use any Geant4 NIST material name
 materials:
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 5.0
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 8.0
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 2.0
     
- - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 14.0
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 0.5
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 0.8
     
@@ -58,11 +58,11 @@ materials:
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 20.0
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 25.0
 
-  - name: "Nylon"
+   - name: "Nylon"
     geant4_name: "G4_NYLON-6-6"
     thickness_mm: 23.0
 # ─── What to produce ───
